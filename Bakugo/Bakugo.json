@@ -1,0 +1,10 @@
+{
+  "name": "Bakugo",
+  "version": "4.0",
+  "authors": ["IRK Lab Assistant"],
+  "description": "Bot yang dirancang untuk mengejar dan menembak target yang pertama discan dengan efisien",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}

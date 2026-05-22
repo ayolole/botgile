@@ -1,0 +1,10 @@
+{
+  "name": "Deku",
+  "version": "2.0",
+  "authors": ["Melvin"],
+  "description": "Bot yang bebas dan menembak siapa saja yang terlihat, tanpa memprioritaskan target tertentu.",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}
